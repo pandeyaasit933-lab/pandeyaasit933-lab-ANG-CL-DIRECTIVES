@@ -16,9 +16,10 @@
     <p>TODO: use ngFor to display all the names in the 'names' array.</p>
 
     <!-- Do NOT remove the class from the following div element. -->
-    <div *ngFor="" class = 'result'>
+    <div *ngFor="let name of names" class = 'result'>
+      <p>{{name}}</p>
     </div>
-    
+
   </div>
 
 </div>
